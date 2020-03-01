@@ -6,4 +6,4 @@ Student jest opisany przez imię, nazwisko i płeć.
 
 Pokój jest opisany przez numer pokoju i liczbę miejsc.
 
-Listę studentów i pokoi jest wczytywana z plików XML i zapisywana w bazie danych. Po takiej operacji można będzie wykonywać na zapisanych danych różne operacje, np. wyżej wspomnianą operację "zakwateruj". Operacja ta generuje raport wynikowy w postaci pliku tekstowego.
+Listę studentów i pokoi jest wczytywana z plików XML i zapisywana w bazie danych, a następnie wykonywana operacja "zakwateruj", która generuje raport wynikowy w postaci pliku tekstowego.
