@@ -1,9 +1,11 @@
-W akademiku mamy pokoje i kwaterujemy do nich studentów.
+W akademiku mamy pokoje i kwaterujemy do nich studentów, kobiety i mężczyzn osobno.
+Aplikacja prowadzi listy studentów i pokoi, sama przydziela pokoje, tworzy raport
+oraz importuje i eksportuje dane w plikach XML.
 
-Aplikacja pozwala wpisać dane pokoi, studentów, wykonać akcję "zakwateruj" i wyświetlić wynik w postaci listy pokoi z zakwaterowanymi studentami. Kwaterowanie polega na przypisaniu studentów do pokoi i wygenerowaniu rekordów w tabeli przejścia pokoj <-> student, gdzie pole student ma indeks unikalny. Po wygenerowaniu można łatwo listować studentów w pokojach i szukać, w którym pokoju mieszka dany student.
+**[Pełny opis aplikacji](https://szaroblekitny.github.io/akademik/opis.html)**: funkcje, dane,
+kwaterowanie oraz transakcje JTA i XA z rysunkiem.
 
-Student jest opisany przez imię, nazwisko i płeć.
+Zobacz też:
 
-Pokój jest opisany przez numer pokoju i liczbę miejsc.
-
-Listę studentów i pokoi jest wczytywana z plików XML i zapisywana w bazie danych, a następnie wykonywana operacja "zakwateruj", która generuje raport wynikowy w postaci pliku tekstowego.
+- [README](https://github.com/szaroblekitny/akademik/blob/master/README.md): instalacja i uruchomienie (po angielsku)
+- [PLAN](https://github.com/szaroblekitny/akademik/blob/master/PLAN.md): plan i przebieg prac
